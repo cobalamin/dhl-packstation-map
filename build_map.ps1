@@ -188,12 +188,12 @@ $html = @'
     <span class="label">Region / PLZ-Präfix</span>
     <div class="chips" id="cityChips">
       <button class="chip active" data-plz="" data-view="51.16,10.45,6">Ganz DE</button>
-      <button class="chip" data-plz="10,12,13,14" data-view="52.52,13.40,11">Berlin</button>
-      <button class="chip" data-plz="20,21,22" data-view="53.55,10.00,11">Hamburg</button>
+      <button class="chip" data-plz="10,120,121,122,123,124,125,126,130,131,133,134,135,140,141" data-view="52.52,13.40,11">Berlin</button>
+      <button class="chip" data-plz="20,2100,2102,2103,2104,2107,211,220,221,222,223,224,225,226,227" data-view="53.55,10.00,11">Hamburg</button>
       <button class="chip" data-plz="80,81" data-view="48.14,11.58,12">München</button>
-      <button class="chip" data-plz="50,51" data-view="50.94,6.96,11">Köln</button>
-      <button class="chip" data-plz="60" data-view="50.11,8.68,12">Frankfurt</button>
-      <button class="chip" data-plz="70" data-view="48.78,9.18,12">Stuttgart</button>
+      <button class="chip" data-plz="506,507,508,509,510,511" data-view="50.94,6.96,11">Köln</button>
+      <button class="chip" data-plz="603,604,605,659" data-view="50.11,8.68,12">Frankfurt</button>
+      <button class="chip" data-plz="701,703,704,705,706" data-view="48.78,9.18,12">Stuttgart</button>
     </div>
     <div class="row" style="margin-top:6px;">
       <input type="text" id="plzInput" placeholder="Eigener PLZ-Präfix (z. B. 40, 227, 803)" />
