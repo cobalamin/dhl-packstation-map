@@ -225,7 +225,7 @@ $html = @'
   <div class="section">
     <span class="label">Farblegende (Nummernblöcke)</span>
     <div class="legend">
-      <div class="leg-item"><span class="dot" style="background:#94a3b8"></span>0–99 (Sonder/OSM)</div>
+      <div class="leg-item"><span class="dot" style="background:#ffffff;border:1px solid #6b7280"></span>0–99 (Sonder/OSM)</div>
       <div class="leg-item"><span class="dot" style="background:#38bdf8"></span>100–199 (Klassik)</div>
       <div class="leg-item"><span class="dot" style="background:#34d399"></span>200–299 (Ausbau)</div>
       <div class="leg-item"><span class="dot" style="background:#fbbf24"></span>300–599 (Sonder)</div>
@@ -246,7 +246,7 @@ const BLOCK_COUNTS = __BLOCKS_JS__;
 const BRAND_NAMES = ["DHL Packstation", "DHL Poststation", "DeinFach"];
 
 function refColor(r) {
-  if (r < 100) return "#94a3b8";
+  if (r < 100) return "#ffffff";
   if (r < 200) return "#38bdf8";
   if (r < 300) return "#34d399";
   if (r < 600) return "#fbbf24";
@@ -304,7 +304,7 @@ const canvasRenderer = L.canvas({ padding: 0.4 });
 // Build histogram
 const histoEl = document.getElementById("histo");
 const maxB = Math.max(...BLOCK_COUNTS);
-const bColors = ["#94a3b8","#38bdf8","#34d399","#fbbf24","#fbbf24","#fbbf24","#a78bfa","#fb7185","#ef4444","#ef4444"];
+const bColors = ["#ffffff","#38bdf8","#34d399","#fbbf24","#fbbf24","#fbbf24","#a78bfa","#fb7185","#ef4444","#ef4444"];
 for (let i = 0; i <= 9; i++) {
   const wrap = document.createElement("div");
   wrap.className = "bar-wrap";
