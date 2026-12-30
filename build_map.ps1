@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 $baseDir = "C:\Users\simon\.gemini\antigravity\scratch\dhl-packstation-map"
 $inv = [System.Globalization.CultureInfo]::InvariantCulture
 
@@ -154,7 +154,7 @@ $html = @'
   <div style="margin-bottom:4px;">
     <span class="label">Nummer suchen &amp; zoomen</span>
     <div class="row">
-      <input type="number" id="searchRefInput" min="0" max="999" placeholder="z. B. 129, 101, 701" />
+      <input type="text" id="searchRefInput" placeholder="z. B. 129, 8*, *8, 1*8" />
       <button class="btn btn-accent" style="flex:0 0 auto;" onclick="searchByNumber()">Suchen</button>
       <button class="btn" style="flex:0 0 auto;padding:6px 8px;" title="Suche zurücksetzen" onclick="clearSearch()">×</button>
     </div>
@@ -376,17 +376,20 @@ function stationPopupHtml(s) {
     `<br><span style="color:#9ca3af;font-size:11px;">${lat.toFixed(5)}, ${lon.toFixed(5)}</span>`;
 }
 
-function addHighlightMarker(s, openPopup) {
+function addHighlightMarker(s, openPopup, withPulse = true) {
   const [, lat, lon] = s;
-  L.marker([lat, lon], {
-    interactive: false,
-    icon: L.divIcon({ className: "", html: '<div class="highlight-pulse"></div>', iconSize: [24, 24], iconAnchor: [12, 12] })
-  }).addTo(highlightLayer);
+  if (withPulse) {
+    L.marker([lat, lon], {
+      interactive: false,
+      icon: L.divIcon({ className: "", html: '<div class="highlight-pulse"></div>', iconSize: [24, 24], iconAnchor: [12, 12] })
+    }).addTo(highlightLayer);
+  }
   const ring = L.circleMarker([lat, lon], {
-    radius: 9,
+    renderer: canvasRenderer,
+    radius: withPulse ? 9 : 6,
     fillColor: "#ffcc00",
     color: "#d40511",
-    weight: 2.5,
+    weight: withPulse ? 2.5 : 1.5,
     fillOpacity: 0.95
   }).bindPopup(stationPopupHtml(s)).addTo(highlightLayer);
   if (openPopup) ring.openPopup();
@@ -417,13 +420,28 @@ function searchByNumber() {
   listEl.innerHTML = "";
   listEl.style.display = "none";
 
-  if (!raw) { infoEl.textContent = "Bitte eine Nummer eingeben."; return; }
-  const target = parseInt(raw, 10);
-  if (isNaN(target)) { infoEl.textContent = "Ungültige Nummer."; return; }
+  if (!raw) { infoEl.textContent = "Bitte eine Nummer eingeben (z. B. 129 oder 8*)."; return; }
+  const isWildcard = raw.includes("*") || raw.includes("?");
+  let matches = [];
+  let displayQuery = raw;
 
-  let matches = STATIONS.filter(s => s[0] === target);
+  if (isWildcard) {
+    if (!/^[0-9*?]+$/.test(raw)) {
+      infoEl.textContent = "Nur Ziffern sowie * und ? erlaubt.";
+      return;
+    }
+    const regexStr = "^" + raw.replace(/\*/g, ".*").replace(/\?/g, ".") + "$";
+    const re = new RegExp(regexStr);
+    matches = STATIONS.filter(s => re.test(String(s[0])));
+  } else {
+    if (!/^\d+$/.test(raw)) { infoEl.textContent = "Ungültige Nummer."; return; }
+    const target = parseInt(raw, 10);
+    displayQuery = String(target);
+    matches = STATIONS.filter(s => s[0] === target);
+  }
+
   if (matches.length === 0) {
-    infoEl.textContent = `Keine Station mit Nummer #${target} gefunden.`;
+    infoEl.textContent = `Keine Station für #${displayQuery} gefunden.`;
     return;
   }
 
@@ -439,12 +457,13 @@ function searchByNumber() {
   }
 
   let firstMarker = null;
+  const maxPulse = 150;
   for (let i = 0; i < matches.length; i++) {
-    const m = addHighlightMarker(matches[i], false);
+    const m = addHighlightMarker(matches[i], false, matches.length <= maxPulse);
     if (i === 0) firstMarker = m;
   }
 
-  infoEl.textContent = `${matches.length} Treffer für #${target}${scopedNote}`;
+  infoEl.textContent = `${matches.length} Treffer für #${displayQuery}${scopedNote}`;
 
   if (matches.length === 1) {
     map.flyTo([matches[0][1], matches[0][2]], 15, { duration: 0.65 });
