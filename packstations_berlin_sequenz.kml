@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>DHL Packstationen Berlin (Nummern-Sequenz)</name>
+  <Style id="seqLine"><LineStyle><color>ff00ccff</color><width>2</width></LineStyle></Style>
+  <Folder><name>Verbindungslinie (aufsteigend nach Nummer)</name>
+    <Placemark><name>Berlin Sequenz 100 → 999</name><styleUrl>#seqLine</styleUrl><LineString><tessellate>1</tessellate><coordinates>
+      13.500825,52.495521,0
+      13.234294,52.527126,0
+      12.537574,52.461156,0
+      13.364397,52.476216,0
+      13.441385,52.481799,0
+      13.094759,52.377114,0
+      13.300703,52.579281,0
+      13.301477,52.507679,0
+      13.024942,52.416317,0
+      13.34954,52.535856,0
+      13.377999,52.542221,0
+      13.486051,52.464432,0
+      13.03629,52.392824,0
+      13.486919,52.496764,0
+      12.932584,52.374648,0
+      13.287706,52.584612,0
+      13.106203,52.385568,0
+      13.562873,52.438238,0
+      13.02585,52.390726,0
+      13.473267,52.504015,0
+      13.433804,52.511139,0
+      12.96936,52.238064,0
+      12.868467,52.608019,0
+      13.309179,52.518854,0
+      13.362649,52.60076,0
+      13.497259,52.518557,0
+      13.463078,52.424678,0
+      12.847446,52.480094,0
+      13.298052,52.493606,0
+      12.342144,52.609388,0
+      13.483695,52.523059,0
+      13.520434,52.458719,0
+      12.338536,52.52862,0
+      13.495021,52.499099,0
+      13.197604,52.539507,0
+      13.077857,52.394119,0
+      13.378682,52.466642,0
+      12.758628,52.191203,0
+      13.465446,52.500379,0
+      13.589729,52.538758,0
+      13.550977,52.430551,0
+      13.269876,52.293896,0
+      13.307059,52.618291,0
+      12.87445,52.09812,0
+      13.332754,52.508218,0
+      13.586464,52.52279,0
+      13.355704,52.597371,0
+      13.320029,52.412992,0
+      13.323028,52.456012,0
+      13.26269,52.299168,0
+      13.359768,52.420627,0
+      13.433752,52.511144,0
+      13.389017,52.435143,0
+      13.328078,52.565379,0
+      13.324884,52.461623,0
+      13.26216,52.436864,0
+      13.206964,52.529481,0
+      13.308251,52.585294,0
+      13.299618,52.539244,0
+      13.009231,52.404949,0
+      13.01177,52.389873,0
+      13.30769,52.471813,0
+      13.302328,52.494156,0
+      13.369718,52.545773,0
+      13.04991,52.396384,0
+      13.478539,52.500328,0
+      13.486044,52.464043,0
+      13.163704,52.550703,0
+      13.12887,52.391787,0
+      13.426463,52.526451,0
+      12.53436,52.410885,0
+      13.536871,52.418793,0
+      13.211839,52.382148,0
+      13.519485,52.496994,0
+      13.455474,52.474316,0
+      13.195957,52.534138,0
+      13.088905,52.38137,0
+      13.435248,52.451739,0
+      13.291865,52.632923,0
+      12.973942,52.412401,0
+      13.308806,52.492389,0
+      13.055066,52.395519,0
+      13.52563,52.463037,0
+      13.365468,52.57209,0
+      13.454352,52.530278,0
+      13.443514,52.546859,0
+      13.335562,52.564831,0
+      12.546537,52.408193,0
+      13.329757,52.56449,0
+      12.522915,52.434221,0
+      12.504283,52.42563,0
+      12.88022,52.608887,0
+      13.037568,52.41408,0
+      13.023386,52.414262,0
+      13.37531,52.500264,0
+      13.012489,52.419755,0
+      13.4971,52.539387,0
+      13.537534,52.417808,0
+      13.415649,52.507484,0
+      12.911095,52.367142,0
+      12.411692,52.403141,0
+      13.512475,52.507993,0
+      13.335602,52.594979,0
+      13.44585,52.534607,0
+      13.352696,52.482554,0
+      13.109555,52.385081,0
+      13.559453,52.50692,0
+      13.211549,52.548574,0
+      13.258954,52.435133,0
+      13.586152,52.442289,0
+      13.547605,52.43246,0
+      12.939514,52.363582,0
+      13.446631,52.534969,0
+      13.235415,52.608391,0
+      12.997416,52.346316,0
+      13.438236,52.513505,0
+      13.526856,52.423953,0
+      13.19504,52.550886,0
+      12.572526,52.404837,0
+      13.572972,52.470954,0
+      13.054129,52.425239,0
+      13.548892,52.43833,0
+      13.37497,52.55596,0
+      13.086094,52.379037,0
+      13.292331,52.592335,0
+      13.085649,52.392287,0
+      13.423138,52.498849,0
+      13.025712,52.38979,0
+      13.458629,52.468659,0
+      13.404427,52.512334,0
+      13.069348,52.400374,0
+      13.128452,52.394151,0
+      12.919849,52.371031,0
+      13.415536,52.507512,0
+      13.546801,52.440441,0
+      13.453513,52.429738,0
+      13.085807,52.39257,0
+      12.546762,52.419929,0
+      13.454619,52.51401,0
+      12.552228,52.418699,0
+      13.338556,52.473955,0
+      12.572587,52.404847,0
+      13.376596,52.434499,0
+      12.565384,52.40055,0
+      13.541038,52.441806,0
+      13.390332,52.49268,0
+      12.336865,52.583924,0
+      13.509999,52.457469,0
+      13.311026,52.468466,0
+      13.351461,52.439534,0
+      13.38468,52.448728,0
+      12.8565,52.610349,0
+      13.432156,52.517281,0
+      13.286885,52.591414,0
+      13.243869,52.543779,0
+      13.178694,52.517831,0
+      13.125061,52.382126,0
+      13.196515,52.529682,0
+      12.341997,52.609498,0
+      13.389077,52.435156,0
+      12.533521,52.430601,0
+      13.422329,52.56203,0
+      13.422371,52.485572,0
+      13.074513,52.407911,0
+      13.445286,52.510881,0
+      13.401106,52.548737,0
+      13.221102,52.316674,0
+      13.314732,52.366499,0
+      13.509632,52.574603,0
+      13.478943,52.527455,0
+      13.364093,52.523785,0
+      13.196808,52.542939,0
+      13.264015,52.457596,0
+      13.111765,52.360726,0
+      13.430075,52.520823,0
+      13.52547,52.451891,0
+      13.258644,52.435192,0
+      13.443924,52.525471,0
+      13.356696,52.536242,0
+      13.364329,52.561879,0
+      13.436723,52.511479,0
+      13.429186,52.607613,0
+      13.313886,52.484359,0
+      13.561194,52.492457,0
+      13.290252,52.492933,0
+      13.493348,52.635738,0
+      13.377793,52.54943,0
+      13.268554,52.440028,0
+      13.305631,52.469698,0
+      13.28694,52.482754,0
+      13.370538,52.487914,0
+      13.335432,52.579492,0
+      13.345932,52.546357,0
+      13.296001,52.479165,0
+      13.462642,52.516088,0
+      13.390437,52.398163,0
+      13.394718,52.566309,0
+      13.51845,52.487474,0
+      13.523761,52.477666,0
+      13.561567,52.445751,0
+      13.496589,52.535976,0
+      13.192675,52.431194,0
+      13.299323,52.489609,0
+      13.55744,52.557616,0
+      13.485449,52.517998,0
+      13.31526,52.452542,0
+      13.302712,52.529243,0
+      13.351239,52.449066,0
+      13.451932,52.53748,0
+      13.440734,52.541402,0
+      13.315362,52.480725,0
+      13.375888,52.55876,0
+      13.385416,52.538152,0
+      13.45382,52.519348,0
+      13.312876,52.429857,0
+      13.4975,52.509758,0
+      13.431118,52.452103,0
+      13.210609,52.55888,0
+      13.409855,52.55008,0
+      13.371272,52.49382,0
+      13.456302,52.561536,0
+      13.394223,52.509844,0
+      13.513776,52.550537,0
+      13.515502,52.504536,0
+      13.460062,52.505902,0
+      13.356744,52.549496,0
+      13.373667,52.458869,0
+      13.357557,52.539694,0
+      13.348708,52.552071,0
+      13.435046,52.501573,0
+      13.585343,52.520763,0
+      13.58984,52.538691,0
+      13.362607,52.433607,0
+      13.297682,52.457308,0
+      13.444299,52.53301,0
+      13.544824,52.434477,0
+      13.563608,52.51315,0
+      13.38935,52.464063,0
+      13.424788,52.458562,0
+      13.216909,52.427219,0
+      13.527007,52.445545,0
+      13.358731,52.412695,0
+      13.279747,52.523854,0
+      13.293301,52.488743,0
+      13.561765,52.446976,0
+      13.226396,52.584915,0
+      13.195677,52.519583,0
+      13.34572,52.531411,0
+      13.530374,52.451586,0
+      13.556163,52.568139,0
+      13.299406,52.577774,0
+      13.496322,52.505755,0
+      13.302985,52.409728,0
+      13.341914,52.466922,0
+      13.429854,52.557008,0
+      13.391454,52.440923,0
+      13.37677,52.430785,0
+      13.170557,52.534671,0
+      13.362536,52.581303,0
+      13.505402,52.459011,0
+      13.347128,52.581125,0
+      13.470686,52.52885,0
+      13.447203,52.485805,0
+      13.367012,52.46247,0
+      13.405267,52.404048,0
+      13.375204,52.49011,0
+      13.259262,52.543882,0
+      13.401069,52.581157,0
+      13.553139,52.54889,0
+      13.309318,52.518906,0
+      13.34484,52.491876,0
+      13.229781,52.62488,0
+      13.420416,52.392768,0
+      13.442996,52.542862,0
+      13.40775,52.504943,0
+      13.471649,52.513748,0
+      13.405563,52.497413,0
+      13.524009,52.405618,0
+      13.402418,52.391666,0
+      13.41011,52.581937,0
+      13.433092,52.476767,0
+      13.47432,52.505643,0
+      13.345621,52.552617,0
+      13.556472,52.438117,0
+      13.349292,52.456194,0
+      13.553172,52.548931,0
+      13.31282,52.466925,0
+      13.592288,52.452877,0
+      13.341402,52.479176,0
+      13.416895,52.480122,0
+      13.405968,52.427708,0
+      13.367276,52.417621,0
+      13.461868,52.469329,0
+      13.449408,52.455664,0
+      13.40711,52.444468,0
+      13.556064,52.455084,0
+      13.536332,52.533165,0
+      13.327937,52.530631,0
+      13.422063,52.513578,0
+      13.434469,52.47838,0
+      13.553277,52.513676,0
+      13.288009,52.519065,0
+      13.429238,52.546401,0
+      13.53905,52.45257,0
+      13.563516,52.549624,0
+      13.362183,52.420814,0
+      13.184735,52.514886,0
+      13.210421,52.527458,0
+      13.513243,52.46826,0
+      13.590237,52.517126,0
+      13.381268,52.534887,0
+      13.350758,52.409071,0
+      13.52517,52.463227,0
+      13.600917,52.440149,0
+      13.36721,52.434422,0
+      13.40887,52.43977,0
+      13.227583,52.507192,0
+      13.501793,52.515515,0
+      13.377377,52.492145,0
+      13.291334,52.582987,0
+      13.301131,52.517266,0
+      13.194696,52.548012,0
+      13.42882,52.477173,0
+      13.471072,52.61608,0
+      13.324177,52.462882,0
+      13.316972,52.586398,0
+      13.398475,52.573949,0
+      13.403202,52.591633,0
+      13.588886,52.441323,0
+      13.440544,52.509467,0
+      13.360649,52.545299,0
+      13.581801,52.462173,0
+      13.362165,52.417221,0
+      13.590026,52.537529,0
+      13.588788,52.50412,0
+      13.514262,52.55042,0
+      13.477816,52.522536,0
+      13.431444,52.492214,0
+      13.478216,52.607791,0
+      13.308154,52.4092,0
+      13.437285,52.55655,0
+      13.548213,52.431181,0
+      13.495975,52.46531,0
+      13.084942,52.39219,0
+      13.377314,52.467579,0
+      13.440533,52.550363,0
+      13.187965,52.52825,0
+      13.431913,52.441134,0
+      13.657776,52.413989,0
+      13.326779,52.538992,0
+      13.457149,52.533562,0
+      13.16017,52.532967,0
+      13.497155,52.518555,0
+      13.495556,52.504974,0
+      13.40118,52.581251,0
+      13.424792,52.458638,0
+      13.479712,52.470469,0
+      13.207129,52.554367,0
+      13.196866,52.542849,0
+      13.584149,52.519777,0
+      13.189579,52.533265,0
+      13.581387,52.418023,0
+      13.375617,52.458632,0
+      13.412197,52.506631,0
+      13.561612,52.445871,0
+      13.537371,52.417824,0
+      13.298991,52.503216,0
+      13.35958,52.496387,0
+      13.583927,52.515868,0
+      13.410096,52.581674,0
+      13.432351,52.482497,0
+      13.483692,52.523104,0
+      13.440159,52.50589,0
+      13.18643,52.406976,0
+      13.444429,52.504483,0
+    </coordinates></LineString></Placemark>
+  </Folder>
+  <Folder><name>Packstationen (Berlin)</name>
+    <Placemark><name>#101 (10319)</name><description>DHL Packstation | 10319  Dolgenseestraße 41</description><Point><coordinates>13.500825,52.495521,0</coordinates></Point></Placemark>
+    <Placemark><name>#101 (13597)</name><description>DHL Packstation | 13597  </description><Point><coordinates>13.234294,52.527126,0</coordinates></Point></Placemark>
+    <Placemark><name>#101 (14478)</name><description>DHL Packstation | 14478 Beetzsee Hauptstraße 32</description><Point><coordinates>12.537574,52.461156,0</coordinates></Point></Placemark>
+    <Placemark><name>#102 (10829)</name><description>DHL Packstation | 10829  </description><Point><coordinates>13.364397,52.476216,0</coordinates></Point></Placemark>
+    <Placemark><name>#103 (12045)</name><description>DHL Packstation | 12045  </description><Point><coordinates>13.441385,52.481799,0</coordinates></Point></Placemark>
+    <Placemark><name>#103 (14478)</name><description>DHL Packstation | 14478 Potsdam Erlenhof 32</description><Point><coordinates>13.094759,52.377114,0</coordinates></Point></Placemark>
+    <Placemark><name>#104 (13509)</name><description>DHL Packstation | 13509  </description><Point><coordinates>13.300703,52.579281,0</coordinates></Point></Placemark>
+    <Placemark><name>#105 (10627)</name><description>DHL Packstation | 10627  </description><Point><coordinates>13.301477,52.507679,0</coordinates></Point></Placemark>
+    <Placemark><name>#105 (14469)</name><description> | 14469  </description><Point><coordinates>13.024942,52.416317,0</coordinates></Point></Placemark>
+    <Placemark><name>#106 (10559)</name><description>DHL Packstation | 10559 Berlin Quitzowstraße 38</description><Point><coordinates>13.34954,52.535856,0</coordinates></Point></Placemark>
+    <Placemark><name>#106 (13347)</name><description>DHL Packstation | 13347  </description><Point><coordinates>13.377999,52.542221,0</coordinates></Point></Placemark>
+    <Placemark><name>#107 (12437)</name><description>DHL Packstation | 12437  </description><Point><coordinates>13.486051,52.464432,0</coordinates></Point></Placemark>
+    <Placemark><name>#107 (14471)</name><description>DHL Packstation | 14471  </description><Point><coordinates>13.03629,52.392824,0</coordinates></Point></Placemark>
+    <Placemark><name>#108 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.486919,52.496764,0</coordinates></Point></Placemark>
+    <Placemark><name>#109 (14542)</name><description>DHL Packstation | 14542  </description><Point><coordinates>12.932584,52.374648,0</coordinates></Point></Placemark>
+    <Placemark><name>#110 (13507)</name><description>DHL Packstation | 13507  </description><Point><coordinates>13.287706,52.584612,0</coordinates></Point></Placemark>
+    <Placemark><name>#110 (14482)</name><description>DHL Packstation | 14482  </description><Point><coordinates>13.106203,52.385568,0</coordinates></Point></Placemark>
+    <Placemark><name>#111 (12557)</name><description>DHL Packstation | 12557  </description><Point><coordinates>13.562873,52.438238,0</coordinates></Point></Placemark>
+    <Placemark><name>#112 (14471)</name><description>DHL Packstation | 14471  </description><Point><coordinates>13.02585,52.390726,0</coordinates></Point></Placemark>
+    <Placemark><name>#113 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.473267,52.504015,0</coordinates></Point></Placemark>
+    <Placemark><name>#115 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.433804,52.511139,0</coordinates></Point></Placemark>
+    <Placemark><name>#115 (14547)</name><description>DHL Packstation | 14547  </description><Point><coordinates>12.96936,52.238064,0</coordinates></Point></Placemark>
+    <Placemark><name>#115 (14641)</name><description>DHL Packstation | 14641 Nauen Hamburger Straße 21</description><Point><coordinates>12.868467,52.608019,0</coordinates></Point></Placemark>
+    <Placemark><name>#116 (10587)</name><description>DHL Packstation | 10587  </description><Point><coordinates>13.309179,52.518854,0</coordinates></Point></Placemark>
+    <Placemark><name>#116 (13439)</name><description>DHL Packstation | 13439  </description><Point><coordinates>13.362649,52.60076,0</coordinates></Point></Placemark>
+    <Placemark><name>#117 (10365)</name><description>DHL Packstation | 10365  Gotlindestraße 40a</description><Point><coordinates>13.497259,52.518557,0</coordinates></Point></Placemark>
+    <Placemark><name>#117 (12353)</name><description>DHL Packstation | 12353  </description><Point><coordinates>13.463078,52.424678,0</coordinates></Point></Placemark>
+    <Placemark><name>#118 (14669)</name><description>DHL Packstation | 14669  </description><Point><coordinates>12.847446,52.480094,0</coordinates></Point></Placemark>
+    <Placemark><name>#119 (10709)</name><description>DHL Packstation | 10709  </description><Point><coordinates>13.298052,52.493606,0</coordinates></Point></Placemark>
+    <Placemark><name>#119 (14712)</name><description>DHL Packstation | 14712 Rathenow Mittelstraße 18a</description><Point><coordinates>12.342144,52.609388,0</coordinates></Point></Placemark>
+    <Placemark><name>#120 (10367)</name><description>DHL Packstation | 10367  </description><Point><coordinates>13.483695,52.523059,0</coordinates></Point></Placemark>
+    <Placemark><name>#120 (12459)</name><description>DHL Packstation | 12459  Platz am Kaisersteg 1</description><Point><coordinates>13.520434,52.458719,0</coordinates></Point></Placemark>
+    <Placemark><name>#120 (14727)</name><description>DHL Packstation | 14727  </description><Point><coordinates>12.338536,52.52862,0</coordinates></Point></Placemark>
+    <Placemark><name>#122 (10319)</name><description>DHL Packstation | 10319  </description><Point><coordinates>13.495021,52.499099,0</coordinates></Point></Placemark>
+    <Placemark><name>#122 (13597)</name><description>DHL Packstation | 13597  </description><Point><coordinates>13.197604,52.539507,0</coordinates></Point></Placemark>
+    <Placemark><name>#122 (14473)</name><description>DHL Packstation | 14473  </description><Point><coordinates>13.077857,52.394119,0</coordinates></Point></Placemark>
+    <Placemark><name>#124 (12103)</name><description>DHL Packstation | 12103  </description><Point><coordinates>13.378682,52.466642,0</coordinates></Point></Placemark>
+    <Placemark><name>#124 (12437)</name><description> | 12437  </description><Point><coordinates>12.758628,52.191203,0</coordinates></Point></Placemark>
+    <Placemark><name>#125 (10245)</name><description>DHL Packstation | 10245  </description><Point><coordinates>13.465446,52.500379,0</coordinates></Point></Placemark>
+    <Placemark><name>#125 (12629)</name><description>DHL Packstation | 12629  </description><Point><coordinates>13.589729,52.538758,0</coordinates></Point></Placemark>
+    <Placemark><name>#126 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.550977,52.430551,0</coordinates></Point></Placemark>
+    <Placemark><name>#126 (14974)</name><description>DHL Packstation | 14974  </description><Point><coordinates>13.269876,52.293896,0</coordinates></Point></Placemark>
+    <Placemark><name>#127 (13467)</name><description>DHL Packstation | 13467  </description><Point><coordinates>13.307059,52.618291,0</coordinates></Point></Placemark>
+    <Placemark><name>#128 (12437)</name><description>DHL Packstation | 12437  </description><Point><coordinates>12.87445,52.09812,0</coordinates></Point></Placemark>
+    <Placemark><name>#129 (10623)</name><description>DHL Packstation | 10623  </description><Point><coordinates>13.332754,52.508218,0</coordinates></Point></Placemark>
+    <Placemark><name>#129 (12619)</name><description>DHL Packstation | 12619  </description><Point><coordinates>13.586464,52.52279,0</coordinates></Point></Placemark>
+    <Placemark><name>#129 (13439)</name><description>DHL Packstation | 13439  </description><Point><coordinates>13.355704,52.597371,0</coordinates></Point></Placemark>
+    <Placemark><name>#130 (12207)</name><description>DHL Packstation | 12207  </description><Point><coordinates>13.320029,52.412992,0</coordinates></Point></Placemark>
+    <Placemark><name>#131 (12165)</name><description>DHL Packstation | 12165  </description><Point><coordinates>13.323028,52.456012,0</coordinates></Point></Placemark>
+    <Placemark><name>#131 (14974)</name><description>DHL Packstation | 14974  </description><Point><coordinates>13.26269,52.299168,0</coordinates></Point></Placemark>
+    <Placemark><name>#134 (12249)</name><description>DHL Packstation | 12249  </description><Point><coordinates>13.359768,52.420627,0</coordinates></Point></Placemark>
+    <Placemark><name>#135 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.433752,52.511144,0</coordinates></Point></Placemark>
+    <Placemark><name>#135 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.389017,52.435143,0</coordinates></Point></Placemark>
+    <Placemark><name>#135 (13403)</name><description>DHL Packstation | 13403  </description><Point><coordinates>13.328078,52.565379,0</coordinates></Point></Placemark>
+    <Placemark><name>#136 (12163)</name><description>DHL Packstation | 12163  </description><Point><coordinates>13.324884,52.461623,0</coordinates></Point></Placemark>
+    <Placemark><name>#137 (14169)</name><description>DHL Packstation | 14169  </description><Point><coordinates>13.26216,52.436864,0</coordinates></Point></Placemark>
+    <Placemark><name>#138 (13597)</name><description>DHL Packstation | 13597  </description><Point><coordinates>13.206964,52.529481,0</coordinates></Point></Placemark>
+    <Placemark><name>#139 (13509)</name><description>DHL Packstation | 13509  Miraustraße 62</description><Point><coordinates>13.308251,52.585294,0</coordinates></Point></Placemark>
+    <Placemark><name>#140 (13627)</name><description>DHL Packstation | 13627  </description><Point><coordinates>13.299618,52.539244,0</coordinates></Point></Placemark>
+    <Placemark><name>#140 (14469)</name><description>DHL Packstation | 14469  </description><Point><coordinates>13.009231,52.404949,0</coordinates></Point></Placemark>
+    <Placemark><name>#141 (14471)</name><description>DHL Packstation | 14471  </description><Point><coordinates>13.01177,52.389873,0</coordinates></Point></Placemark>
+    <Placemark><name>#142 (14197)</name><description>DHL Packstation | 14197  </description><Point><coordinates>13.30769,52.471813,0</coordinates></Point></Placemark>
+    <Placemark><name>#143 (10709)</name><description>DHL Packstation | 10709  </description><Point><coordinates>13.302328,52.494156,0</coordinates></Point></Placemark>
+    <Placemark><name>#143 (13347)</name><description>DHL Packstation | 13347  </description><Point><coordinates>13.369718,52.545773,0</coordinates></Point></Placemark>
+    <Placemark><name>#143 (14467)</name><description>DHL Packstation | 14467 Potsdam Breite Straße 17</description><Point><coordinates>13.04991,52.396384,0</coordinates></Point></Placemark>
+    <Placemark><name>#144 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.478539,52.500328,0</coordinates></Point></Placemark>
+    <Placemark><name>#145 (12437)</name><description>DHL Packstation | 12437  </description><Point><coordinates>13.486044,52.464043,0</coordinates></Point></Placemark>
+    <Placemark><name>#145 (13589)</name><description>DHL Packstation | 13589  </description><Point><coordinates>13.163704,52.550703,0</coordinates></Point></Placemark>
+    <Placemark><name>#145 (14482)</name><description>Deutsche Post DHL | 14482  </description><Point><coordinates>13.12887,52.391787,0</coordinates></Point></Placemark>
+    <Placemark><name>#146 (10249)</name><description>DHL Packstation | 10249  </description><Point><coordinates>13.426463,52.526451,0</coordinates></Point></Placemark>
+    <Placemark><name>#146 (14770)</name><description>DHL Packstation | 14770  </description><Point><coordinates>12.53436,52.410885,0</coordinates></Point></Placemark>
+    <Placemark><name>#147 (12524)</name><description>DHL Packstation | 12524  </description><Point><coordinates>13.536871,52.418793,0</coordinates></Point></Placemark>
+    <Placemark><name>#147 (14532)</name><description>DHL Packstation | 14532  </description><Point><coordinates>13.211839,52.382148,0</coordinates></Point></Placemark>
+    <Placemark><name>#148 (10319)</name><description>DHL Packstation | 10319  </description><Point><coordinates>13.519485,52.496994,0</coordinates></Point></Placemark>
+    <Placemark><name>#148 (12057)</name><description>DHL Packstation | 12057  </description><Point><coordinates>13.455474,52.474316,0</coordinates></Point></Placemark>
+    <Placemark><name>#148 (13581)</name><description>DHL Packstation | 13581  </description><Point><coordinates>13.195957,52.534138,0</coordinates></Point></Placemark>
+    <Placemark><name>#148 (14478)</name><description>DHL Packstation | 14478  </description><Point><coordinates>13.088905,52.38137,0</coordinates></Point></Placemark>
+    <Placemark><name>#149 (12347)</name><description>DHL Packstation | 12347  </description><Point><coordinates>13.435248,52.451739,0</coordinates></Point></Placemark>
+    <Placemark><name>#150 (13465)</name><description>DHL Packstation | 13465  </description><Point><coordinates>13.291865,52.632923,0</coordinates></Point></Placemark>
+    <Placemark><name>#150 (14469)</name><description> | 14469  </description><Point><coordinates>12.973942,52.412401,0</coordinates></Point></Placemark>
+    <Placemark><name>#151 (10709)</name><description>DHL Packstation | 10709  </description><Point><coordinates>13.308806,52.492389,0</coordinates></Point></Placemark>
+    <Placemark><name>#151 (14467)</name><description>DHL Packstation | 14467 Potsdam Breite Straße 5</description><Point><coordinates>13.055066,52.395519,0</coordinates></Point></Placemark>
+    <Placemark><name>#152 (12459)</name><description>DHL Packstation | 12459  </description><Point><coordinates>13.52563,52.463037,0</coordinates></Point></Placemark>
+    <Placemark><name>#152 (13409)</name><description>DHL Packstation | 13409  </description><Point><coordinates>13.365468,52.57209,0</coordinates></Point></Placemark>
+    <Placemark><name>#153 (10407)</name><description>DHL Packstation | 10407  </description><Point><coordinates>13.454352,52.530278,0</coordinates></Point></Placemark>
+    <Placemark><name>#155 (10409)</name><description>DHL Packstation | 10409  </description><Point><coordinates>13.443514,52.546859,0</coordinates></Point></Placemark>
+    <Placemark><name>#156 (13407)</name><description>DHL Packstation | 13407  </description><Point><coordinates>13.335562,52.564831,0</coordinates></Point></Placemark>
+    <Placemark><name>#156 (14770)</name><description>DHL Packstation | 14770  </description><Point><coordinates>12.546537,52.408193,0</coordinates></Point></Placemark>
+    <Placemark><name>#157 (13403)</name><description>DHL Packstation | 13403  </description><Point><coordinates>13.329757,52.56449,0</coordinates></Point></Placemark>
+    <Placemark><name>#157 (14772)</name><description>DHL Packstation | 14772  </description><Point><coordinates>12.522915,52.434221,0</coordinates></Point></Placemark>
+    <Placemark><name>#158 (14772)</name><description>DHL Packstation | 14772  </description><Point><coordinates>12.504283,52.42563,0</coordinates></Point></Placemark>
+    <Placemark><name>#159 (14641)</name><description>DHL Packstation | 14641 Nauen Dammstraße 7a</description><Point><coordinates>12.88022,52.608887,0</coordinates></Point></Placemark>
+    <Placemark><name>#160 (14469)</name><description>DHL Packstation | 14469  </description><Point><coordinates>13.037568,52.41408,0</coordinates></Point></Placemark>
+    <Placemark><name>#160 (14469)</name><description>Packstation | 14469  </description><Point><coordinates>13.023386,52.414262,0</coordinates></Point></Placemark>
+    <Placemark><name>#161 (10963)</name><description>DHL Packstation | 10963  </description><Point><coordinates>13.37531,52.500264,0</coordinates></Point></Placemark>
+    <Placemark><name>#161 (14469)</name><description>Packstation | 14469  </description><Point><coordinates>13.012489,52.419755,0</coordinates></Point></Placemark>
+    <Placemark><name>#162 (13055)</name><description>DHL Packstation | 13055  </description><Point><coordinates>13.4971,52.539387,0</coordinates></Point></Placemark>
+    <Placemark><name>#163 (12524)</name><description>DHL Packstation | 12524  </description><Point><coordinates>13.537534,52.417808,0</coordinates></Point></Placemark>
+    <Placemark><name>#164 (10179)</name><description>DHL Packstation | 10179  </description><Point><coordinates>13.415649,52.507484,0</coordinates></Point></Placemark>
+    <Placemark><name>#164 (14542)</name><description>Deutsche Post DHL | 14542  </description><Point><coordinates>12.911095,52.367142,0</coordinates></Point></Placemark>
+    <Placemark><name>#164 (14774)</name><description>DHL Packstation | 14774  </description><Point><coordinates>12.411692,52.403141,0</coordinates></Point></Placemark>
+    <Placemark><name>#165 (10315)</name><description>DHL Packstation | 10315  </description><Point><coordinates>13.512475,52.507993,0</coordinates></Point></Placemark>
+    <Placemark><name>#165 (13435)</name><description>DHL Packstation | 13435  </description><Point><coordinates>13.335602,52.594979,0</coordinates></Point></Placemark>
+    <Placemark><name>#166 (10407)</name><description>DHL Packstation | 10407  Kniprodestraße 26</description><Point><coordinates>13.44585,52.534607,0</coordinates></Point></Placemark>
+    <Placemark><name>#167 (12247)</name><description>DHL Packstation | 12247  </description><Point><coordinates>13.352696,52.482554,0</coordinates></Point></Placemark>
+    <Placemark><name>#167 (14482)</name><description>Deutsche Post DHL | 14482  </description><Point><coordinates>13.109555,52.385081,0</coordinates></Point></Placemark>
+    <Placemark><name>#168 (12683)</name><description>DHL Packstation | 12683  </description><Point><coordinates>13.559453,52.50692,0</coordinates></Point></Placemark>
+    <Placemark><name>#168 (13585)</name><description>DHL Packstation | 13585 Berlin Parkstraße 2B</description><Point><coordinates>13.211549,52.548574,0</coordinates></Point></Placemark>
+    <Placemark><name>#168 (14163)</name><description>DHL Packstation | 14163  </description><Point><coordinates>13.258954,52.435133,0</coordinates></Point></Placemark>
+    <Placemark><name>#169 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.586152,52.442289,0</coordinates></Point></Placemark>
+    <Placemark><name>#170 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.547605,52.43246,0</coordinates></Point></Placemark>
+    <Placemark><name>#170 (14542)</name><description>DHL Packstation | 14542  </description><Point><coordinates>12.939514,52.363582,0</coordinates></Point></Placemark>
+    <Placemark><name>#171 (10407)</name><description>DHL Packstation | 10407  </description><Point><coordinates>13.446631,52.534969,0</coordinates></Point></Placemark>
+    <Placemark><name>#171 (13503)</name><description>DHL Packstation | 13503  Bekassinenweg 24</description><Point><coordinates>13.235415,52.608391,0</coordinates></Point></Placemark>
+    <Placemark><name>#171 (14548)</name><description>DHL Packstation | 14548  </description><Point><coordinates>12.997416,52.346316,0</coordinates></Point></Placemark>
+    <Placemark><name>#172 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.438236,52.513505,0</coordinates></Point></Placemark>
+    <Placemark><name>#172 (12524)</name><description>DHL Packstation | 12524  </description><Point><coordinates>13.526856,52.423953,0</coordinates></Point></Placemark>
+    <Placemark><name>#172 (13585)</name><description>DHL Packstation | 13585  </description><Point><coordinates>13.19504,52.550886,0</coordinates></Point></Placemark>
+    <Placemark><name>#173 (14776)</name><description>DHL Packstation | 14776  </description><Point><coordinates>12.572526,52.404837,0</coordinates></Point></Placemark>
+    <Placemark><name>#174 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.572972,52.470954,0</coordinates></Point></Placemark>
+    <Placemark><name>#175 (14469)</name><description>DHL Packstation | 14469  </description><Point><coordinates>13.054129,52.425239,0</coordinates></Point></Placemark>
+    <Placemark><name>#176 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.548892,52.43833,0</coordinates></Point></Placemark>
+    <Placemark><name>#176 (13359)</name><description>DHL Packstation | 13359  </description><Point><coordinates>13.37497,52.55596,0</coordinates></Point></Placemark>
+    <Placemark><name>#176 (14478)</name><description>Packstation | 14478  </description><Point><coordinates>13.086094,52.379037,0</coordinates></Point></Placemark>
+    <Placemark><name>#178 (13507)</name><description>DHL Packstation | 13507  </description><Point><coordinates>13.292331,52.592335,0</coordinates></Point></Placemark>
+    <Placemark><name>#178 (14482)</name><description>DHL Packstation | 14482  </description><Point><coordinates>13.085649,52.392287,0</coordinates></Point></Placemark>
+    <Placemark><name>#179 (10999)</name><description>DHL Packstation | 10999  </description><Point><coordinates>13.423138,52.498849,0</coordinates></Point></Placemark>
+    <Placemark><name>#179 (14471)</name><description>DHL Packstation | 14471  </description><Point><coordinates>13.025712,52.38979,0</coordinates></Point></Placemark>
+    <Placemark><name>#180 (12057)</name><description>DHL Packstation | 12057  </description><Point><coordinates>13.458629,52.468659,0</coordinates></Point></Placemark>
+    <Placemark><name>#181 (10179)</name><description>DHL Packstation | 10179  </description><Point><coordinates>13.404427,52.512334,0</coordinates></Point></Placemark>
+    <Placemark><name>#181 (14467)</name><description>DHL Packstation | 14467 Potsdam Holzmarktstraße 2-3</description><Point><coordinates>13.069348,52.400374,0</coordinates></Point></Placemark>
+    <Placemark><name>#182 (14482)</name><description>Deutsche Post DHL | 14482  </description><Point><coordinates>13.128452,52.394151,0</coordinates></Point></Placemark>
+    <Placemark><name>#182 (14542)</name><description>DHL Packstation | 14542  </description><Point><coordinates>12.919849,52.371031,0</coordinates></Point></Placemark>
+    <Placemark><name>#183 (10179)</name><description>DHL Packstation | 10179  </description><Point><coordinates>13.415536,52.507512,0</coordinates></Point></Placemark>
+    <Placemark><name>#183 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.546801,52.440441,0</coordinates></Point></Placemark>
+    <Placemark><name>#184 (12351)</name><description>DHL Packstation | 12351  </description><Point><coordinates>13.453513,52.429738,0</coordinates></Point></Placemark>
+    <Placemark><name>#184 (14482)</name><description>DHL Packstation | 14482  </description><Point><coordinates>13.085807,52.39257,0</coordinates></Point></Placemark>
+    <Placemark><name>#184 (14770)</name><description>DHL Packstation | 14770  </description><Point><coordinates>12.546762,52.419929,0</coordinates></Point></Placemark>
+    <Placemark><name>#185 (10245)</name><description>DHL Packstation | 10245  </description><Point><coordinates>13.454619,52.51401,0</coordinates></Point></Placemark>
+    <Placemark><name>#185 (14770)</name><description>DHL Packstation | 14770  </description><Point><coordinates>12.552228,52.418699,0</coordinates></Point></Placemark>
+    <Placemark><name>#186 (12159)</name><description>DHL Packstation | 12159  </description><Point><coordinates>13.338556,52.473955,0</coordinates></Point></Placemark>
+    <Placemark><name>#186 (14776)</name><description>DHL Packstation | 14776  </description><Point><coordinates>12.572587,52.404847,0</coordinates></Point></Placemark>
+    <Placemark><name>#187 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.376596,52.434499,0</coordinates></Point></Placemark>
+    <Placemark><name>#187 (14776)</name><description>DHL Packstation | 14776  </description><Point><coordinates>12.565384,52.40055,0</coordinates></Point></Placemark>
+    <Placemark><name>#188 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.541038,52.441806,0</coordinates></Point></Placemark>
+    <Placemark><name>#189 (10961)</name><description>DHL Packstation | 10961  </description><Point><coordinates>13.390332,52.49268,0</coordinates></Point></Placemark>
+    <Placemark><name>#191 (14712)</name><description>DHL Packstation | 14712  </description><Point><coordinates>12.336865,52.583924,0</coordinates></Point></Placemark>
+    <Placemark><name>#192 (12459)</name><description>DHL Packstation | 12459  </description><Point><coordinates>13.509999,52.457469,0</coordinates></Point></Placemark>
+    <Placemark><name>#193 (14197)</name><description>DHL Packstation | 14197  </description><Point><coordinates>13.311026,52.468466,0</coordinates></Point></Placemark>
+    <Placemark><name>#195 (12247)</name><description>DHL Packstation | 12247  </description><Point><coordinates>13.351461,52.439534,0</coordinates></Point></Placemark>
+    <Placemark><name>#196 (12109)</name><description>DHL Packstation | 12109  </description><Point><coordinates>13.38468,52.448728,0</coordinates></Point></Placemark>
+    <Placemark><name>#196 (14641)</name><description>DHL Packstation | 14641 Nauen Schillerstraße 2</description><Point><coordinates>12.8565,52.610349,0</coordinates></Point></Placemark>
+    <Placemark><name>#199 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.432156,52.517281,0</coordinates></Point></Placemark>
+    <Placemark><name>#199 (13507)</name><description>DHL Packstation | 13507  </description><Point><coordinates>13.286885,52.591414,0</coordinates></Point></Placemark>
+    <Placemark><name>#200 (13599)</name><description>DHL Packstation | 13599  </description><Point><coordinates>13.243869,52.543779,0</coordinates></Point></Placemark>
+    <Placemark><name>#201 (13593)</name><description>DHL Packstation | 13593  </description><Point><coordinates>13.178694,52.517831,0</coordinates></Point></Placemark>
+    <Placemark><name>#201 (14480)</name><description>DHL Packstation | 14480  </description><Point><coordinates>13.125061,52.382126,0</coordinates></Point></Placemark>
+    <Placemark><name>#202 (13581)</name><description>DHL Packstation | 13581  </description><Point><coordinates>13.196515,52.529682,0</coordinates></Point></Placemark>
+    <Placemark><name>#202 (14712)</name><description>DHL Packstation | 14712 Rathenow Mittelstraße 18a</description><Point><coordinates>12.341997,52.609498,0</coordinates></Point></Placemark>
+    <Placemark><name>#203 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.389077,52.435156,0</coordinates></Point></Placemark>
+    <Placemark><name>#203 (14772)</name><description>DHL Packstation | 14772  </description><Point><coordinates>12.533521,52.430601,0</coordinates></Point></Placemark>
+    <Placemark><name>#205 (13189)</name><description>DHL Packstation | 13189  </description><Point><coordinates>13.422329,52.56203,0</coordinates></Point></Placemark>
+    <Placemark><name>#206 (10967)</name><description>DHL Packstation | 10967  </description><Point><coordinates>13.422371,52.485572,0</coordinates></Point></Placemark>
+    <Placemark><name>#206 (14467)</name><description>DHL Packstation | 14467  </description><Point><coordinates>13.074513,52.407911,0</coordinates></Point></Placemark>
+    <Placemark><name>#207 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.445286,52.510881,0</coordinates></Point></Placemark>
+    <Placemark><name>#208 (10437)</name><description>DHL Packstation | 10437  </description><Point><coordinates>13.401106,52.548737,0</coordinates></Point></Placemark>
+    <Placemark><name>#208 (14974)</name><description>DHL Packstation | 14974  </description><Point><coordinates>13.221102,52.316674,0</coordinates></Point></Placemark>
+    <Placemark><name>#208 (14979)</name><description>DHL Packstation | 14979  </description><Point><coordinates>13.314732,52.366499,0</coordinates></Point></Placemark>
+    <Placemark><name>#210 (13059)</name><description>DHL Packstation | 13059  </description><Point><coordinates>13.509632,52.574603,0</coordinates></Point></Placemark>
+    <Placemark><name>#211 (10369)</name><description>DHL Packstation | 10369  </description><Point><coordinates>13.478943,52.527455,0</coordinates></Point></Placemark>
+    <Placemark><name>#211 (10557)</name><description>DHL Packstation | 10557  Invalidenstraße 59</description><Point><coordinates>13.364093,52.523785,0</coordinates></Point></Placemark>
+    <Placemark><name>#211 (13585)</name><description>DHL Packstation | 13585  </description><Point><coordinates>13.196808,52.542939,0</coordinates></Point></Placemark>
+    <Placemark><name>#211 (14195)</name><description>DHL Packstation | 14195  </description><Point><coordinates>13.264015,52.457596,0</coordinates></Point></Placemark>
+    <Placemark><name>#211 (14478)</name><description>DHL Packstation | 14478  </description><Point><coordinates>13.111765,52.360726,0</coordinates></Point></Placemark>
+    <Placemark><name>#212 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.430075,52.520823,0</coordinates></Point></Placemark>
+    <Placemark><name>#212 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.52547,52.451891,0</coordinates></Point></Placemark>
+    <Placemark><name>#212 (14163)</name><description>DHL Packstation | 14163  </description><Point><coordinates>13.258644,52.435192,0</coordinates></Point></Placemark>
+    <Placemark><name>#214 (10249)</name><description>DHL Packstation | 10249  </description><Point><coordinates>13.443924,52.525471,0</coordinates></Point></Placemark>
+    <Placemark><name>#216 (10559)</name><description>DHL Packstation | 10559  </description><Point><coordinates>13.356696,52.536242,0</coordinates></Point></Placemark>
+    <Placemark><name>#217 (13409)</name><description>DHL Packstation | 13409  </description><Point><coordinates>13.364329,52.561879,0</coordinates></Point></Placemark>
+    <Placemark><name>#218 (10243)</name><description>DHL Packstation | 10243  Straße der Pariser Kommune 11</description><Point><coordinates>13.436723,52.511479,0</coordinates></Point></Placemark>
+    <Placemark><name>#218 (13127)</name><description>DHL Packstation | 13127  </description><Point><coordinates>13.429186,52.607613,0</coordinates></Point></Placemark>
+    <Placemark><name>#219 (10713)</name><description>DHL Packstation | 10713 Berlin Barstr. 42</description><Point><coordinates>13.313886,52.484359,0</coordinates></Point></Placemark>
+    <Placemark><name>#219 (12683)</name><description>DHL Packstation | 12683  </description><Point><coordinates>13.561194,52.492457,0</coordinates></Point></Placemark>
+    <Placemark><name>#221 (14193)</name><description>DHL Packstation | 14193  </description><Point><coordinates>13.290252,52.492933,0</coordinates></Point></Placemark>
+    <Placemark><name>#222 (13125)</name><description>DHL Packstation | 13125 Berlin Wiltbergstraße 23</description><Point><coordinates>13.493348,52.635738,0</coordinates></Point></Placemark>
+    <Placemark><name>#223 (13357)</name><description>DHL Packstation | 13357  Pankstraße 32-39</description><Point><coordinates>13.377793,52.54943,0</coordinates></Point></Placemark>
+    <Placemark><name>#223 (14169)</name><description>DHL Packstation | 14169  </description><Point><coordinates>13.268554,52.440028,0</coordinates></Point></Placemark>
+    <Placemark><name>#224 (14199)</name><description>DHL Packstation | 14199  </description><Point><coordinates>13.305631,52.469698,0</coordinates></Point></Placemark>
+    <Placemark><name>#226 (14193)</name><description>DHL Packstation | 14193  </description><Point><coordinates>13.28694,52.482754,0</coordinates></Point></Placemark>
+    <Placemark><name>#227 (10829)</name><description>DHL Packstation | 10829  Monumentenstraße 14</description><Point><coordinates>13.370538,52.487914,0</coordinates></Point></Placemark>
+    <Placemark><name>#228 (13437)</name><description>DHL Packstation | 13437  </description><Point><coordinates>13.335432,52.579492,0</coordinates></Point></Placemark>
+    <Placemark><name>#229 (13353)</name><description>DHL Packstation | 13353  </description><Point><coordinates>13.345932,52.546357,0</coordinates></Point></Placemark>
+    <Placemark><name>#229 (14199)</name><description>DHL Packstation | 14199  </description><Point><coordinates>13.296001,52.479165,0</coordinates></Point></Placemark>
+    <Placemark><name>#230 (10247)</name><description>DHL Packstation | 10247  </description><Point><coordinates>13.462642,52.516088,0</coordinates></Point></Placemark>
+    <Placemark><name>#233 (12305)</name><description>DHL Packstation | 12305  </description><Point><coordinates>13.390437,52.398163,0</coordinates></Point></Placemark>
+    <Placemark><name>#234 (13187)</name><description>DHL Packstation | 13187  </description><Point><coordinates>13.394718,52.566309,0</coordinates></Point></Placemark>
+    <Placemark><name>#237 (10318)</name><description>DHL Packstation | 10318  </description><Point><coordinates>13.51845,52.487474,0</coordinates></Point></Placemark>
+    <Placemark><name>#239 (10318)</name><description>DHL Packstation | 10318  Treskowallee 138</description><Point><coordinates>13.523761,52.477666,0</coordinates></Point></Placemark>
+    <Placemark><name>#240 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.561567,52.445751,0</coordinates></Point></Placemark>
+    <Placemark><name>#240 (13055)</name><description>DHL Packstation | 13055  </description><Point><coordinates>13.496589,52.535976,0</coordinates></Point></Placemark>
+    <Placemark><name>#241 (14129)</name><description>DHL Packstation | 14129  </description><Point><coordinates>13.192675,52.431194,0</coordinates></Point></Placemark>
+    <Placemark><name>#243 (10709)</name><description>DHL Packstation | 10709  </description><Point><coordinates>13.299323,52.489609,0</coordinates></Point></Placemark>
+    <Placemark><name>#243 (12687)</name><description>DHL Packstation | 12687  </description><Point><coordinates>13.55744,52.557616,0</coordinates></Point></Placemark>
+    <Placemark><name>#244 (10365)</name><description>DHL Packstation | 10365  </description><Point><coordinates>13.485449,52.517998,0</coordinates></Point></Placemark>
+    <Placemark><name>#245 (12165)</name><description>DHL Packstation | 12165  </description><Point><coordinates>13.31526,52.452542,0</coordinates></Point></Placemark>
+    <Placemark><name>#246 (10589)</name><description>DHL Packstation | 10589  </description><Point><coordinates>13.302712,52.529243,0</coordinates></Point></Placemark>
+    <Placemark><name>#247 (12169)</name><description>DHL Packstation | 12169  </description><Point><coordinates>13.351239,52.449066,0</coordinates></Point></Placemark>
+    <Placemark><name>#250 (10407)</name><description>DHL Packstation | 10407  </description><Point><coordinates>13.451932,52.53748,0</coordinates></Point></Placemark>
+    <Placemark><name>#251 (10409)</name><description>DHL Packstation | 10409  </description><Point><coordinates>13.440734,52.541402,0</coordinates></Point></Placemark>
+    <Placemark><name>#253 (10713)</name><description>DHL Packstation | 10713  </description><Point><coordinates>13.315362,52.480725,0</coordinates></Point></Placemark>
+    <Placemark><name>#254 (13359)</name><description>DHL Packstation | 13359  </description><Point><coordinates>13.375888,52.55876,0</coordinates></Point></Placemark>
+    <Placemark><name>#255 (13355)</name><description>DHL Packstation | 13355  Feldstraße 10</description><Point><coordinates>13.385416,52.538152,0</coordinates></Point></Placemark>
+    <Placemark><name>#256 (10249)</name><description>DHL Packstation | 10249  Weidenweg 55</description><Point><coordinates>13.45382,52.519348,0</coordinates></Point></Placemark>
+    <Placemark><name>#256 (12207)</name><description>DHL Packstation | 12207  </description><Point><coordinates>13.312876,52.429857,0</coordinates></Point></Placemark>
+    <Placemark><name>#257 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.4975,52.509758,0</coordinates></Point></Placemark>
+    <Placemark><name>#259 (12347)</name><description>DHL Packstation | 12347  </description><Point><coordinates>13.431118,52.452103,0</coordinates></Point></Placemark>
+    <Placemark><name>#260 (13587)</name><description>DHL Packstation | 13587  </description><Point><coordinates>13.210609,52.55888,0</coordinates></Point></Placemark>
+    <Placemark><name>#261 (10439)</name><description>DHL Packstation | 10439  </description><Point><coordinates>13.409855,52.55008,0</coordinates></Point></Placemark>
+    <Placemark><name>#262 (10965)</name><description>DHL Packstation | 10965  </description><Point><coordinates>13.371272,52.49382,0</coordinates></Point></Placemark>
+    <Placemark><name>#263 (13088)</name><description>DHL Packstation | 13088  </description><Point><coordinates>13.456302,52.561536,0</coordinates></Point></Placemark>
+    <Placemark><name>#264 (10117)</name><description>DHL Packstation | 10117  </description><Point><coordinates>13.394223,52.509844,0</coordinates></Point></Placemark>
+    <Placemark><name>#267 (13053)</name><description>DHL Packstation | 13053  </description><Point><coordinates>13.513776,52.550537,0</coordinates></Point></Placemark>
+    <Placemark><name>#268 (10315)</name><description>DHL Packstation | 10315  </description><Point><coordinates>13.515502,52.504536,0</coordinates></Point></Placemark>
+    <Placemark><name>#269 (10245)</name><description>DHL Packstation | 10245  </description><Point><coordinates>13.460062,52.505902,0</coordinates></Point></Placemark>
+    <Placemark><name>#270 (13347)</name><description>DHL Packstation | 13347  </description><Point><coordinates>13.356744,52.549496,0</coordinates></Point></Placemark>
+    <Placemark><name>#271 (12103)</name><description>DHL Packstation | 12103  </description><Point><coordinates>13.373667,52.458869,0</coordinates></Point></Placemark>
+    <Placemark><name>#272 (13353)</name><description>DHL Packstation | 13353  </description><Point><coordinates>13.357557,52.539694,0</coordinates></Point></Placemark>
+    <Placemark><name>#273 (13349)</name><description>DHL Packstation | 13349  </description><Point><coordinates>13.348708,52.552071,0</coordinates></Point></Placemark>
+    <Placemark><name>#274 (10999)</name><description>DHL Packstation | 10999  </description><Point><coordinates>13.435046,52.501573,0</coordinates></Point></Placemark>
+    <Placemark><name>#275 (12619)</name><description>DHL Packstation | 12619  </description><Point><coordinates>13.585343,52.520763,0</coordinates></Point></Placemark>
+    <Placemark><name>#278 (12629)</name><description>DHL Packstation | 12629  </description><Point><coordinates>13.58984,52.538691,0</coordinates></Point></Placemark>
+    <Placemark><name>#281 (12249)</name><description>DHL Packstation | 12249  </description><Point><coordinates>13.362607,52.433607,0</coordinates></Point></Placemark>
+    <Placemark><name>#286 (14195)</name><description>DHL Packstation | 14195  </description><Point><coordinates>13.297682,52.457308,0</coordinates></Point></Placemark>
+    <Placemark><name>#287 (10407)</name><description>DHL Packstation | 10407 Berlin Conrad-Blenkle-Straße 42</description><Point><coordinates>13.444299,52.53301,0</coordinates></Point></Placemark>
+    <Placemark><name>#289 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.544824,52.434477,0</coordinates></Point></Placemark>
+    <Placemark><name>#292 (12683)</name><description>DHL Packstation | 12683  </description><Point><coordinates>13.563608,52.51315,0</coordinates></Point></Placemark>
+    <Placemark><name>#294 (12099)</name><description>DHL Packstation | 12099  </description><Point><coordinates>13.38935,52.464063,0</coordinates></Point></Placemark>
+    <Placemark><name>#296 (12347)</name><description>DHL Packstation | 12347  </description><Point><coordinates>13.424788,52.458562,0</coordinates></Point></Placemark>
+    <Placemark><name>#297 (14129)</name><description>DHL Packstation | 14129  </description><Point><coordinates>13.216909,52.427219,0</coordinates></Point></Placemark>
+    <Placemark><name>#298 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.527007,52.445545,0</coordinates></Point></Placemark>
+    <Placemark><name>#299 (12279)</name><description>DHL Packstation | 12279  </description><Point><coordinates>13.358731,52.412695,0</coordinates></Point></Placemark>
+    <Placemark><name>#349 (14059)</name><description>DHL Packstation | 14059  </description><Point><coordinates>13.279747,52.523854,0</coordinates></Point></Placemark>
+    <Placemark><name>#383 (14193)</name><description>DHL Packstation | 14193  </description><Point><coordinates>13.293301,52.488743,0</coordinates></Point></Placemark>
+    <Placemark><name>#385 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.561765,52.446976,0</coordinates></Point></Placemark>
+    <Placemark><name>#388 (13505)</name><description>DHL Packstation | 13505 Berlin Falkenplatz 3</description><Point><coordinates>13.226396,52.584915,0</coordinates></Point></Placemark>
+    <Placemark><name>#401 (13595)</name><description>DHL Packstation | 13595  </description><Point><coordinates>13.195677,52.519583,0</coordinates></Point></Placemark>
+    <Placemark><name>#405 (10559)</name><description>DHL Packstation | 10559  </description><Point><coordinates>13.34572,52.531411,0</coordinates></Point></Placemark>
+    <Placemark><name>#408 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.530374,52.451586,0</coordinates></Point></Placemark>
+    <Placemark><name>#409 (12689)</name><description>DHL Packstation | 12689  </description><Point><coordinates>13.556163,52.568139,0</coordinates></Point></Placemark>
+    <Placemark><name>#410 (13509)</name><description>DHL Packstation | 13509  </description><Point><coordinates>13.299406,52.577774,0</coordinates></Point></Placemark>
+    <Placemark><name>#411 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.496322,52.505755,0</coordinates></Point></Placemark>
+    <Placemark><name>#411 (12207)</name><description>DHL Packstation | 12207  </description><Point><coordinates>13.302985,52.409728,0</coordinates></Point></Placemark>
+    <Placemark><name>#412 (12157)</name><description>DHL Packstation | 12157  </description><Point><coordinates>13.341914,52.466922,0</coordinates></Point></Placemark>
+    <Placemark><name>#415 (13089)</name><description>DHL Packstation | 13089  </description><Point><coordinates>13.429854,52.557008,0</coordinates></Point></Placemark>
+    <Placemark><name>#416 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.391454,52.440923,0</coordinates></Point></Placemark>
+    <Placemark><name>#417 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.37677,52.430785,0</coordinates></Point></Placemark>
+    <Placemark><name>#417 (13581)</name><description>DHL Packstation | 13581  </description><Point><coordinates>13.170557,52.534671,0</coordinates></Point></Placemark>
+    <Placemark><name>#418 (13407)</name><description>DHL Packstation | 13407  </description><Point><coordinates>13.362536,52.581303,0</coordinates></Point></Placemark>
+    <Placemark><name>#419 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.505402,52.459011,0</coordinates></Point></Placemark>
+    <Placemark><name>#420 (13407)</name><description>DHL Packstation | 13407  </description><Point><coordinates>13.347128,52.581125,0</coordinates></Point></Placemark>
+    <Placemark><name>#421 (10369)</name><description>DHL Packstation | 10369  </description><Point><coordinates>13.470686,52.52885,0</coordinates></Point></Placemark>
+    <Placemark><name>#421 (12059)</name><description>DHL Packstation | 12059  </description><Point><coordinates>13.447203,52.485805,0</coordinates></Point></Placemark>
+    <Placemark><name>#426 (12103)</name><description>DHL Packstation | 12103  </description><Point><coordinates>13.367012,52.46247,0</coordinates></Point></Placemark>
+    <Placemark><name>#429 (12305)</name><description>DHL Packstation | 12305  </description><Point><coordinates>13.405267,52.404048,0</coordinates></Point></Placemark>
+    <Placemark><name>#431 (10965)</name><description>DHL Packstation | 10965  </description><Point><coordinates>13.375204,52.49011,0</coordinates></Point></Placemark>
+    <Placemark><name>#432 (13629)</name><description>DHL Packstation | 13629  </description><Point><coordinates>13.259262,52.543882,0</coordinates></Point></Placemark>
+    <Placemark><name>#434 (13156)</name><description>DHL Packstation | 13156  </description><Point><coordinates>13.401069,52.581157,0</coordinates></Point></Placemark>
+    <Placemark><name>#436 (12679)</name><description>DHL Packstation | 12679  </description><Point><coordinates>13.553139,52.54889,0</coordinates></Point></Placemark>
+    <Placemark><name>#437 (10587)</name><description>DHL Packstation | 10587  </description><Point><coordinates>13.309318,52.518906,0</coordinates></Point></Placemark>
+    <Placemark><name>#438 (10779)</name><description>DHL Packstation | 10779  </description><Point><coordinates>13.34484,52.491876,0</coordinates></Point></Placemark>
+    <Placemark><name>#440 (13503)</name><description>DHL Packstation | 13503  </description><Point><coordinates>13.229781,52.62488,0</coordinates></Point></Placemark>
+    <Placemark><name>#442 (12309)</name><description>DHL Packstation | 12309  </description><Point><coordinates>13.420416,52.392768,0</coordinates></Point></Placemark>
+    <Placemark><name>#445 (10409)</name><description>DHL Packstation | 10409  </description><Point><coordinates>13.442996,52.542862,0</coordinates></Point></Placemark>
+    <Placemark><name>#447 (10969)</name><description>DHL Packstation | 10969  </description><Point><coordinates>13.40775,52.504943,0</coordinates></Point></Placemark>
+    <Placemark><name>#448 (10247)</name><description>DHL Packstation | 10247  </description><Point><coordinates>13.471649,52.513748,0</coordinates></Point></Placemark>
+    <Placemark><name>#449 (10969)</name><description>DHL Packstation | 10969  </description><Point><coordinates>13.405563,52.497413,0</coordinates></Point></Placemark>
+    <Placemark><name>#453 (12524)</name><description>DHL Packstation | 12524  </description><Point><coordinates>13.524009,52.405618,0</coordinates></Point></Placemark>
+    <Placemark><name>#454 (12305)</name><description>DHL Packstation | 12305  </description><Point><coordinates>13.402418,52.391666,0</coordinates></Point></Placemark>
+    <Placemark><name>#456 (13156)</name><description>DHL Packstation | 13156  </description><Point><coordinates>13.41011,52.581937,0</coordinates></Point></Placemark>
+    <Placemark><name>#457 (12053)</name><description>DHL Packstation | 12053  </description><Point><coordinates>13.433092,52.476767,0</coordinates></Point></Placemark>
+    <Placemark><name>#461 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.47432,52.505643,0</coordinates></Point></Placemark>
+    <Placemark><name>#464 (13349)</name><description>DHL Packstation | 13349  </description><Point><coordinates>13.345621,52.552617,0</coordinates></Point></Placemark>
+    <Placemark><name>#466 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.556472,52.438117,0</coordinates></Point></Placemark>
+    <Placemark><name>#467 (12169)</name><description>DHL Packstation | 12169  </description><Point><coordinates>13.349292,52.456194,0</coordinates></Point></Placemark>
+    <Placemark><name>#467 (12679)</name><description>DHL Packstation | 12679  </description><Point><coordinates>13.553172,52.548931,0</coordinates></Point></Placemark>
+    <Placemark><name>#467 (14197)</name><description>DHL Packstation | 14197  </description><Point><coordinates>13.31282,52.466925,0</coordinates></Point></Placemark>
+    <Placemark><name>#469 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.592288,52.452877,0</coordinates></Point></Placemark>
+    <Placemark><name>#470 (10825)</name><description>DHL Packstation | 10825  </description><Point><coordinates>13.341402,52.479176,0</coordinates></Point></Placemark>
+    <Placemark><name>#471 (10965)</name><description>DHL Packstation | 10965  </description><Point><coordinates>13.416895,52.480122,0</coordinates></Point></Placemark>
+    <Placemark><name>#472 (12107)</name><description>DHL Packstation | 12107  </description><Point><coordinates>13.405968,52.427708,0</coordinates></Point></Placemark>
+    <Placemark><name>#473 (12277)</name><description>DHL Packstation | 12277  Marienfelder Allee 101</description><Point><coordinates>13.367276,52.417621,0</coordinates></Point></Placemark>
+    <Placemark><name>#474 (12057)</name><description>DHL Packstation | 12057  </description><Point><coordinates>13.461868,52.469329,0</coordinates></Point></Placemark>
+    <Placemark><name>#475 (12359)</name><description>DHL Packstation | 12359  </description><Point><coordinates>13.449408,52.455664,0</coordinates></Point></Placemark>
+    <Placemark><name>#477 (12057)</name><description>DHL Packstation | 12057  </description><Point><coordinates>13.40711,52.444468,0</coordinates></Point></Placemark>
+    <Placemark><name>#478 (12459)</name><description>DHL Packstation | 12459  </description><Point><coordinates>13.556064,52.455084,0</coordinates></Point></Placemark>
+    <Placemark><name>#479 (12681)</name><description>DHL Packstation | 12681  </description><Point><coordinates>13.536332,52.533165,0</coordinates></Point></Placemark>
+    <Placemark><name>#480 (10553)</name><description>DHL Packstation | 10553  </description><Point><coordinates>13.327937,52.530631,0</coordinates></Point></Placemark>
+    <Placemark><name>#481 (10179)</name><description>DHL Packstation | 10179  </description><Point><coordinates>13.422063,52.513578,0</coordinates></Point></Placemark>
+    <Placemark><name>#482 (12053)</name><description>DHL Packstation | 12053  </description><Point><coordinates>13.434469,52.47838,0</coordinates></Point></Placemark>
+    <Placemark><name>#485 (12683)</name><description>DHL Packstation | 12683  </description><Point><coordinates>13.553277,52.513676,0</coordinates></Point></Placemark>
+    <Placemark><name>#491 (14059)</name><description>DHL Packstation | 14059  </description><Point><coordinates>13.288009,52.519065,0</coordinates></Point></Placemark>
+    <Placemark><name>#494 (10409)</name><description>DHL Packstation | 10409  </description><Point><coordinates>13.429238,52.546401,0</coordinates></Point></Placemark>
+    <Placemark><name>#495 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.53905,52.45257,0</coordinates></Point></Placemark>
+    <Placemark><name>#497 (12679)</name><description>DHL Packstation | 12679  Jan-Petersen-Straße 16</description><Point><coordinates>13.563516,52.549624,0</coordinates></Point></Placemark>
+    <Placemark><name>#501 (12249)</name><description>DHL Packstation | 12249  </description><Point><coordinates>13.362183,52.420814,0</coordinates></Point></Placemark>
+    <Placemark><name>#502 (13595)</name><description>DHL Packstation | 13595  </description><Point><coordinates>13.184735,52.514886,0</coordinates></Point></Placemark>
+    <Placemark><name>#504 (13597)</name><description>DHL Packstation | 13597  </description><Point><coordinates>13.210421,52.527458,0</coordinates></Point></Placemark>
+    <Placemark><name>#505 (12459)</name><description>DHL Packstation | 12459  </description><Point><coordinates>13.513243,52.46826,0</coordinates></Point></Placemark>
+    <Placemark><name>#506 (12619)</name><description>DHL Packstation | 12619  </description><Point><coordinates>13.590237,52.517126,0</coordinates></Point></Placemark>
+    <Placemark><name>#507 (10115)</name><description>DHL Packstation | 10115  </description><Point><coordinates>13.381268,52.534887,0</coordinates></Point></Placemark>
+    <Placemark><name>#508 (12279)</name><description>DHL Packstation | 12279  </description><Point><coordinates>13.350758,52.409071,0</coordinates></Point></Placemark>
+    <Placemark><name>#509 (12459)</name><description>DHL Packstation | 12459  </description><Point><coordinates>13.52517,52.463227,0</coordinates></Point></Placemark>
+    <Placemark><name>#510 (12559)</name><description>DHL Packstation | 12559  </description><Point><coordinates>13.600917,52.440149,0</coordinates></Point></Placemark>
+    <Placemark><name>#513 (12249)</name><description>DHL Packstation | 12249  </description><Point><coordinates>13.36721,52.434422,0</coordinates></Point></Placemark>
+    <Placemark><name>#515 (12109)</name><description>DHL Packstation | 12109  An der alten Gärtnerei 1</description><Point><coordinates>13.40887,52.43977,0</coordinates></Point></Placemark>
+    <Placemark><name>#515 (14055)</name><description>DHL Packstation | 14055  </description><Point><coordinates>13.227583,52.507192,0</coordinates></Point></Placemark>
+    <Placemark><name>#516 (10365)</name><description>DHL Packstation | 10365  </description><Point><coordinates>13.501793,52.515515,0</coordinates></Point></Placemark>
+    <Placemark><name>#520 (10965)</name><description>DHL Packstation | 10965  </description><Point><coordinates>13.377377,52.492145,0</coordinates></Point></Placemark>
+    <Placemark><name>#525 (13509)</name><description>DHL Packstation | 13509  </description><Point><coordinates>13.291334,52.582987,0</coordinates></Point></Placemark>
+    <Placemark><name>#527 (10585)</name><description>DHL Packstation | 10585  </description><Point><coordinates>13.301131,52.517266,0</coordinates></Point></Placemark>
+    <Placemark><name>#528 (13585)</name><description>DHL Packstation | 13585  </description><Point><coordinates>13.194696,52.548012,0</coordinates></Point></Placemark>
+    <Placemark><name>#533 (12053)</name><description>DHL Packstation | 12053  </description><Point><coordinates>13.42882,52.477173,0</coordinates></Point></Placemark>
+    <Placemark><name>#533 (13125)</name><description>DHL Packstation | 13125 Berlin Hubertusdamm</description><Point><coordinates>13.471072,52.61608,0</coordinates></Point></Placemark>
+    <Placemark><name>#537 (12163)</name><description>DHL Packstation | 12163  </description><Point><coordinates>13.324177,52.462882,0</coordinates></Point></Placemark>
+    <Placemark><name>#541 (13509)</name><description>DHL Packstation | 13509  </description><Point><coordinates>13.316972,52.586398,0</coordinates></Point></Placemark>
+    <Placemark><name>#547 (13156)</name><description>DHL Packstation | 13156  Grabbeallee 29</description><Point><coordinates>13.398475,52.573949,0</coordinates></Point></Placemark>
+    <Placemark><name>#548 (13158)</name><description>DHL Packstation | 13158  </description><Point><coordinates>13.403202,52.591633,0</coordinates></Point></Placemark>
+    <Placemark><name>#556 (12559)</name><description>DHL Packstation | 12559  </description><Point><coordinates>13.588886,52.441323,0</coordinates></Point></Placemark>
+    <Placemark><name>#578 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.440544,52.509467,0</coordinates></Point></Placemark>
+    <Placemark><name>#583 (13353)</name><description>DHL Packstation | 13353  Müllerstraße 156b</description><Point><coordinates>13.360649,52.545299,0</coordinates></Point></Placemark>
+    <Placemark><name>#584 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.581801,52.462173,0</coordinates></Point></Placemark>
+    <Placemark><name>#585 (12277)</name><description>DHL Packstation | 12277  </description><Point><coordinates>13.362165,52.417221,0</coordinates></Point></Placemark>
+    <Placemark><name>#587 (12629)</name><description>DHL Packstation | 12629  </description><Point><coordinates>13.590026,52.537529,0</coordinates></Point></Placemark>
+    <Placemark><name>#590 (12621)</name><description>DHL Packstation | 12621  </description><Point><coordinates>13.588788,52.50412,0</coordinates></Point></Placemark>
+    <Placemark><name>#591 (13053)</name><description>DHL Packstation | 13053  </description><Point><coordinates>13.514262,52.55042,0</coordinates></Point></Placemark>
+    <Placemark><name>#594 (10367)</name><description>DHL Packstation | 10367  </description><Point><coordinates>13.477816,52.522536,0</coordinates></Point></Placemark>
+    <Placemark><name>#595 (12047)</name><description>DHL Packstation | 12047  </description><Point><coordinates>13.431444,52.492214,0</coordinates></Point></Placemark>
+    <Placemark><name>#596 (13125)</name><description>DHL Packstation | 13125 Berlin Blankenburger Chaussee 10</description><Point><coordinates>13.478216,52.607791,0</coordinates></Point></Placemark>
+    <Placemark><name>#597 (12207)</name><description>DHL Packstation | 12207  </description><Point><coordinates>13.308154,52.4092,0</coordinates></Point></Placemark>
+    <Placemark><name>#597 (13086)</name><description>DHL Packstation | 13086  </description><Point><coordinates>13.437285,52.55655,0</coordinates></Point></Placemark>
+    <Placemark><name>#598 (12489)</name><description>DHL Packstation | 12489  </description><Point><coordinates>13.548213,52.431181,0</coordinates></Point></Placemark>
+    <Placemark><name>#600 (12437)</name><description>DHL Packstation | 12437  </description><Point><coordinates>13.495975,52.46531,0</coordinates></Point></Placemark>
+    <Placemark><name>#601 (14482)</name><description>DeinFach | 14482  </description><Point><coordinates>13.084942,52.39219,0</coordinates></Point></Placemark>
+    <Placemark><name>#603 (12103)</name><description>DHL Packstation | 12103  </description><Point><coordinates>13.377314,52.467579,0</coordinates></Point></Placemark>
+    <Placemark><name>#607 (13086)</name><description>DHL Packstation | 13086  </description><Point><coordinates>13.440533,52.550363,0</coordinates></Point></Placemark>
+    <Placemark><name>#608 (13581)</name><description>DHL Packstation | 13581  </description><Point><coordinates>13.187965,52.52825,0</coordinates></Point></Placemark>
+    <Placemark><name>#610 (12349)</name><description>DeinFach | 12349 Berlin Neumarkplan 1a</description><Point><coordinates>13.431913,52.441134,0</coordinates></Point></Placemark>
+    <Placemark><name>#612 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.657776,52.413989,0</coordinates></Point></Placemark>
+    <Placemark><name>#613 (13627)</name><description>DHL Packstation | 13627  </description><Point><coordinates>13.326779,52.538992,0</coordinates></Point></Placemark>
+    <Placemark><name>#618 (10407)</name><description>DHL Packstation | 10407  </description><Point><coordinates>13.457149,52.533562,0</coordinates></Point></Placemark>
+    <Placemark><name>#619 (13581)</name><description>DeinFach | 13581  </description><Point><coordinates>13.16017,52.532967,0</coordinates></Point></Placemark>
+    <Placemark><name>#621 (10365)</name><description>DHL Packstation | 10365  </description><Point><coordinates>13.497155,52.518555,0</coordinates></Point></Placemark>
+    <Placemark><name>#623 (10317)</name><description>DHL Packstation | 10317  </description><Point><coordinates>13.495556,52.504974,0</coordinates></Point></Placemark>
+    <Placemark><name>#625 (13156)</name><description>DHL Packstation | 13156  </description><Point><coordinates>13.40118,52.581251,0</coordinates></Point></Placemark>
+    <Placemark><name>#627 (12347)</name><description>DHL Packstation | 12347  </description><Point><coordinates>13.424792,52.458638,0</coordinates></Point></Placemark>
+    <Placemark><name>#628 (12437)</name><description>DHL Packstation | 12437  </description><Point><coordinates>13.479712,52.470469,0</coordinates></Point></Placemark>
+    <Placemark><name>#633 (13587)</name><description>DHL Packstation | 13587  </description><Point><coordinates>13.207129,52.554367,0</coordinates></Point></Placemark>
+    <Placemark><name>#638 (13585)</name><description>DHL Packstation | 13585  </description><Point><coordinates>13.196866,52.542849,0</coordinates></Point></Placemark>
+    <Placemark><name>#639 (12619)</name><description>DeinFach Automat | 12619  </description><Point><coordinates>13.584149,52.519777,0</coordinates></Point></Placemark>
+    <Placemark><name>#641 (13581)</name><description>DHL Packstation | 13581  </description><Point><coordinates>13.189579,52.533265,0</coordinates></Point></Placemark>
+    <Placemark><name>#645 (12439)</name><description>DHL Packstation | 12439  </description><Point><coordinates>13.581387,52.418023,0</coordinates></Point></Placemark>
+    <Placemark><name>#651 (12103)</name><description>DHL Packstation | 12103  </description><Point><coordinates>13.375617,52.458632,0</coordinates></Point></Placemark>
+    <Placemark><name>#660 (10179)</name><description> | 10179  Heinrich-Heine-Straße 30</description><Point><coordinates>13.412197,52.506631,0</coordinates></Point></Placemark>
+    <Placemark><name>#668 (12555)</name><description>DHL Packstation | 12555  </description><Point><coordinates>13.561612,52.445871,0</coordinates></Point></Placemark>
+    <Placemark><name>#671 (12524)</name><description>DHL Packstation | 12524  </description><Point><coordinates>13.537371,52.417824,0</coordinates></Point></Placemark>
+    <Placemark><name>#691 (10627)</name><description>DHL Packstation | 10627  </description><Point><coordinates>13.298991,52.503216,0</coordinates></Point></Placemark>
+    <Placemark><name>#692 (10781)</name><description> | 10781  Winterfeldtstraße 10</description><Point><coordinates>13.35958,52.496387,0</coordinates></Point></Placemark>
+    <Placemark><name>#695 (12619)</name><description>DHL Packstation | 12619  </description><Point><coordinates>13.583927,52.515868,0</coordinates></Point></Placemark>
+    <Placemark><name>#696 (13156)</name><description>DHL Packstation | 13156  </description><Point><coordinates>13.410096,52.581674,0</coordinates></Point></Placemark>
+    <Placemark><name>#713 (12043)</name><description>Poststation | 12043  </description><Point><coordinates>13.432351,52.482497,0</coordinates></Point></Placemark>
+    <Placemark><name>#719 (10367)</name><description>DHL Packstation | 10367  </description><Point><coordinates>13.483692,52.523104,0</coordinates></Point></Placemark>
+    <Placemark><name>#801 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.440159,52.50589,0</coordinates></Point></Placemark>
+    <Placemark><name>#801 (14532)</name><description>DHL Packstation | 14532 Kleinmachnow Marktplatz</description><Point><coordinates>13.18643,52.406976,0</coordinates></Point></Placemark>
+    <Placemark><name>#804 (10243)</name><description>DHL Packstation | 10243  </description><Point><coordinates>13.444429,52.504483,0</coordinates></Point></Placemark>
+  </Folder>
+</Document>
+</kml>
